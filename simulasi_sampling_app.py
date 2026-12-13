@@ -25,7 +25,7 @@ from scipy import stats
 # ----------------------------------------------------------------------------
 # PENGATURAN
 # ----------------------------------------------------------------------------
-FILE_DEFAULT = "data_tugas_2_stat_mat.xlsx"
+FILE_DEFAULT = "data tugas 2 stat mat.xlsx"
 BIRU, MERAH, HIJAU, INK = "#2a7de1", "#d64545", "#2e9e5b", "#111111"
 JUMLAH_KELAS = 15  # banyak kelas histogram
 
